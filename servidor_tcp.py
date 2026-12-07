@@ -1,15 +1,4 @@
-# -*- coding: utf-8 -*-
-"""
-SERVIDOR TCP del proyecto (basado en el servidor de la práctica L8).
 
-Petición que entiende:   BUSCAR;fuente;nombre;direccion;categorias
-    fuente     = osm | google | bing
-    categorias = nombres separados por comas (por ejemplo: farmacia,transporte)
-Respuesta: el JSON con los resultados, o  ERROR;motivo
-
-Hay que dejar este archivo en la MISMA carpeta que buscador2.py,
-buscador_google.py y buscador_bing.py.
-"""
 
 import json
 from socket import *
